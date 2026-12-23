@@ -1,0 +1,949 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		009DFAFD95CDBBA98BCC24DF /* SessionScoringView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341CDF704D401D3FB25510D1 /* SessionScoringView.swift */; };
+		0B5004C07598D54882118965 /* ShotCalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 852030EB648595F778C86204 /* ShotCalibrationView.swift */; };
+		0BEF90C79D85EF311E93564E /* BackupExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35242A3720244ABDEEF9E831 /* BackupExportService.swift */; };
+		1824095F3C4DFA3E640C64C0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EDBC92FFCD1F6714C3DA1AA5 /* Assets.xcassets */; };
+		19A8BD7ED49201983760BDA3 /* MarketingDemoSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4154C2CDECB2A630A73ADCB /* MarketingDemoSeeder.swift */; };
+		207889AD16FC79E363AEEFDB /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BB222E7F0497948BA59A6D67 /* PrivacyInfo.xcprivacy */; };
+		21D8BF1CFD458BB2C826A3C6 /* ArcheryLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 959DCDFAF7EAEDAEAA2F632B /* ArcheryLocation.swift */; };
+		2A0AFE9F5BBAF82FB4CA2071 /* MarketingWatchDemoSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 977E1020322334DAAB8EC51E /* MarketingWatchDemoSeeder.swift */; };
+		2A724CC7343847B59E5AFBCF /* TargetPhotoCVDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 705ED3248E645FFA6CD0A4F3 /* TargetPhotoCVDetector.swift */; };
+		2C1A0C2586E24900BFE78CE7 /* MotionShotDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9286690D25D5FE3075A3611 /* MotionShotDetector.swift */; };
+		2ECAA8474FEE1CB252FACAE7 /* PhoneSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1183B6623DE4ED320A2F39DE /* PhoneSyncService.swift */; };
+		310881BFB83484F9877B4A01 /* ArcheryCore in Frameworks */ = {isa = PBXBuildFile; productRef = 8E00F8B42C639777698490EB /* ArcheryCore */; };
+		3218CBE12A079A2B4CC1D762 /* CameraPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B8CF11553B034E5D86854EA /* CameraPickerView.swift */; };
+		35711C3EED870BDED0C1CD48 /* BowEquipment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1501628437CD85EFF03EDBEB /* BowEquipment.swift */; };
+		35B5A403045F5FE49114262B /* MatchPlaySimulatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 580A31ACDC6190EE7AF9F4BA /* MatchPlaySimulatorView.swift */; };
+		3BB5079E540A8105DDBFF704 /* SightMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = B920F7A42E2F7E0B33C3C498 /* SightMark.swift */; };
+		3D2F4AE352E0D5AD78A3944D /* TrainingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBF20806EAE30D0E4A12BA72 /* TrainingSession.swift */; };
+		3EC06B8B69930A57E32A2FCC /* ShotCounterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03335E401ED2064F0883864A /* ShotCounterView.swift */; };
+		3F1F7ADE6243E69D87776066 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7A0E151DEB3E91A4D5F36661 /* PrivacyInfo.xcprivacy */; };
+		3FCD8E78C355552384548269 /* StabilityAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1817E73B49F3BF236760CD /* StabilityAnalyzer.swift */; };
+		41CE7E16228D82ECCC0D6476 /* ArcheryWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 72849768A8AE3B844F4CE8C3 /* ArcheryWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		43F79F7CD1C99AC255048DBF /* WatchVisualTargetCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1734811528732455CA862BC /* WatchVisualTargetCanvasView.swift */; };
+		445DEDE46A52ED7E992B2003 /* SessionMetricsSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB14731E5B68146EF3CEACFD /* SessionMetricsSummaryView.swift */; };
+		4C4F2C6EC6793D7D616A2316 /* AnalyticsDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B98EF7487F92C217B19480 /* AnalyticsDashboardView.swift */; };
+		5CB7201083DB061211C9E1E9 /* WorkoutShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44CA48C9A2437BD56DE66BB2 /* WorkoutShareSheet.swift */; };
+		60FAFB326C970281351F58CF /* WatchTimerAndBreathingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B69B39BCE03ECC46E759C78 /* WatchTimerAndBreathingView.swift */; };
+		61987FBDF1DD40FBADB57CD0 /* TargetCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F977D707A5920E480F2EC7 /* TargetCanvasView.swift */; };
+		66AB7050E4FC1DBEE92EC6A6 /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC369B87D84834C1729297E1 /* WorkoutManager.swift */; };
+		67EEAF324025D51CBAC2BB24 /* QuickScoreInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0664C5F209C1FDA14CCE82D4 /* QuickScoreInputView.swift */; };
+		6D1EE27C06D4A8777020C5A1 /* WALineTimerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38B1F0480A9F09DC2415DB42 /* WALineTimerSheet.swift */; };
+		73A0FA8AF5F4D834123A347C /* ArcheryWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F766DA1A28EE82F5E06078B7 /* ArcheryWatchApp.swift */; };
+		75B8DDF1542ECC8E373B3480 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D6AC88E93F813A5D4DF719 /* ContentView.swift */; };
+		8C392EBBBF81F39AA2F96587 /* ActivityTargetLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3768802CBC6AD5BD382972 /* ActivityTargetLogoView.swift */; };
+		8C3AEFC5143551C6FEE98F5B /* ShotCalibrationRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D93734D246F02CDCF4147C3 /* ShotCalibrationRecorder.swift */; };
+		918205A503CD1A5953320EA4 /* ShotCounterState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440524D5802B132C3F0337C1 /* ShotCounterState.swift */; };
+		95F22FE39C4B746B60BA6516 /* EquipmentListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF1B42C92042C6D5740BFC11 /* EquipmentListView.swift */; };
+		9BC9C94D83BD00882E9BD138 /* ArcheryProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4034D3B5DC29C63084C9C3 /* ArcheryProApp.swift */; };
+		A054D7BA0B5FD3F284AA4AD0 /* WatchSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3268340EA2A2834B8C335F9 /* WatchSettings.swift */; };
+		A3EC0B1E8DF920545E0FF9B8 /* BowCalibrationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA77A92DA927853DECDFD2D3 /* BowCalibrationEditorView.swift */; };
+		A4C04EB96805C301D23C97B1 /* TrainingDiaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89EDED4D7D8116C58E45156D /* TrainingDiaryView.swift */; };
+		A84112106DF1FFF9965B640A /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E0D795B13BB75C87AB12CF5 /* LocationManager.swift */; };
+		AC485A094836F5341C142331 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 843BB2127A5A7DEACC89DF60 /* Assets.xcassets */; };
+		BD88FD7541235A6EC443F16C /* WatchSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0212EE63628218FDBEC15249 /* WatchSyncService.swift */; };
+		C49BA08E7E6B450F17FEFB19 /* WorkoutArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C7EF6DD05948151B622D15 /* WorkoutArchiveView.swift */; };
+		C4CD466ADB1F1BDA7AD0E9D5 /* TargetRingColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20748078BEC0BA19F098AF62 /* TargetRingColors.swift */; };
+		C915A44AD2EE58F201F2EE92 /* WorkoutShareCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBAEEB0C20D09BF4037A044C /* WorkoutShareCardView.swift */; };
+		CA0F457B34E6D44E23479C69 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F72592B16016DD41BA9F5DC5 /* LaunchScreen.storyboard */; };
+		D1DA41269618E9B2923DC3A4 /* NewSessionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A31BDBF322839A86FA9E130 /* NewSessionSheet.swift */; };
+		D9F1FE4A3BC024D5EEF909CF /* ShotPhaseBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3A386FBFF4645A2D974326 /* ShotPhaseBannerView.swift */; };
+		DD9F3C7C9A0C1595F2AE563D /* TargetRingColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89F3C977D1EDC3FBE09FD7A8 /* TargetRingColors.swift */; };
+		DF0D0711AAF630ACCAC24651 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03CE8E4B4F86AE0FB4B2FBDE /* ContentView.swift */; };
+		E253BF4F09989BA50009FD59 /* TargetMagnifierOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5BF30870A7A0A18FA21FDD3 /* TargetMagnifierOverlay.swift */; };
+		E40B2CA9139780D7BE7207F5 /* ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8FEF26EBF7327204A85C197 /* ActiveWorkoutView.swift */; };
+		E819CBCEAA5C8410F2DCF5B0 /* ArrowSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6E61AB71E7A4FF78DEE56A4 /* ArrowSet.swift */; };
+		ED7F33C36000412316DC0FBC /* StabilityRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5114E39C6B6E4B65BDBEFA4 /* StabilityRingView.swift */; };
+		EF01410DE5245D789EEF9C7B /* ArcheryShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF29ECB199E81585635ACEF8 /* ArcheryShortcuts.swift */; };
+		F0101586B9DB63BB3E1C9812 /* LocationsDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21AC84104630174CE9650930 /* LocationsDashboardView.swift */; };
+		F02947645278079193B1D4D4 /* SightMarksCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8383D43DDF2D9B8DA6F397D /* SightMarksCalculatorView.swift */; };
+		F073467B967C493A9CB9C009 /* WatchSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E87042E5A6A484BF8C0383B /* WatchSettingsView.swift */; };
+		FBAB3679C2A4E83972A7D8B9 /* ArcheryCore in Frameworks */ = {isa = PBXBuildFile; productRef = 78C699C136551A7B89A3CB0C /* ArcheryCore */; };
+		FBC000928FDEE4A8E2A3D786 /* ShotDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74AF8B62C619B16F318A0D7A /* ShotDetailView.swift */; };
+		FBC6F6AE71A98A7017A31B4C /* WatchWorkoutState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CAC92F0CEE19FFC2CA899F /* WatchWorkoutState.swift */; };
+		FFB2321DDB8F3A23B7A0B120 /* ScoreButtonsBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB196003ACEE6274C8276EF /* ScoreButtonsBar.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F1733AD466773B6747602291 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 827A27E2E26F01FFF892DC9A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 644E8481CC2B6DD3BADF1130;
+			remoteInfo = ArcheryWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B84B53C328503A71EEFED2C9 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				41CE7E16228D82ECCC0D6476 /* ArcheryWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0212EE63628218FDBEC15249 /* WatchSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSyncService.swift; sourceTree = "<group>"; };
+		03335E401ED2064F0883864A /* ShotCounterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotCounterView.swift; sourceTree = "<group>"; };
+		03CE8E4B4F86AE0FB4B2FBDE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0664C5F209C1FDA14CCE82D4 /* QuickScoreInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickScoreInputView.swift; sourceTree = "<group>"; };
+		0E87042E5A6A484BF8C0383B /* WatchSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSettingsView.swift; sourceTree = "<group>"; };
+		0EB196003ACEE6274C8276EF /* ScoreButtonsBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreButtonsBar.swift; sourceTree = "<group>"; };
+		1183B6623DE4ED320A2F39DE /* PhoneSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSyncService.swift; sourceTree = "<group>"; };
+		1501628437CD85EFF03EDBEB /* BowEquipment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BowEquipment.swift; sourceTree = "<group>"; };
+		1B69B39BCE03ECC46E759C78 /* WatchTimerAndBreathingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTimerAndBreathingView.swift; sourceTree = "<group>"; };
+		1B8CF11553B034E5D86854EA /* CameraPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPickerView.swift; sourceTree = "<group>"; };
+		1E0D795B13BB75C87AB12CF5 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		20748078BEC0BA19F098AF62 /* TargetRingColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetRingColors.swift; sourceTree = "<group>"; };
+		21AC84104630174CE9650930 /* LocationsDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationsDashboardView.swift; sourceTree = "<group>"; };
+		2E56506BFA72F2AE55B9A04B /* ArcheryWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ArcheryWatch.entitlements; sourceTree = "<group>"; };
+		341CDF704D401D3FB25510D1 /* SessionScoringView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionScoringView.swift; sourceTree = "<group>"; };
+		35242A3720244ABDEEF9E831 /* BackupExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupExportService.swift; sourceTree = "<group>"; };
+		38B1F0480A9F09DC2415DB42 /* WALineTimerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WALineTimerSheet.swift; sourceTree = "<group>"; };
+		3A31BDBF322839A86FA9E130 /* NewSessionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewSessionSheet.swift; sourceTree = "<group>"; };
+		440524D5802B132C3F0337C1 /* ShotCounterState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotCounterState.swift; sourceTree = "<group>"; };
+		44CA48C9A2437BD56DE66BB2 /* WorkoutShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutShareSheet.swift; sourceTree = "<group>"; };
+		48F4BB2FE0BFF24E7273690D /* ArcheryCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ArcheryCore; path = ArcheryCore; sourceTree = SOURCE_ROOT; };
+		4C3A386FBFF4645A2D974326 /* ShotPhaseBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotPhaseBannerView.swift; sourceTree = "<group>"; };
+		4D93734D246F02CDCF4147C3 /* ShotCalibrationRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotCalibrationRecorder.swift; sourceTree = "<group>"; };
+		580A31ACDC6190EE7AF9F4BA /* MatchPlaySimulatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchPlaySimulatorView.swift; sourceTree = "<group>"; };
+		59B98EF7487F92C217B19480 /* AnalyticsDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsDashboardView.swift; sourceTree = "<group>"; };
+		5FB5AAC4DEEAABB2FF848F32 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		64D6AC88E93F813A5D4DF719 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		705ED3248E645FFA6CD0A4F3 /* TargetPhotoCVDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetPhotoCVDetector.swift; sourceTree = "<group>"; };
+		72849768A8AE3B844F4CE8C3 /* ArcheryWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArcheryWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		74AF8B62C619B16F318A0D7A /* ShotDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotDetailView.swift; sourceTree = "<group>"; };
+		77CA5C07B3F0CF07EBA2818D /* ArcheryPro.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ArcheryPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A0E151DEB3E91A4D5F36661 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7D4034D3B5DC29C63084C9C3 /* ArcheryProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcheryProApp.swift; sourceTree = "<group>"; };
+		843BB2127A5A7DEACC89DF60 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		852030EB648595F778C86204 /* ShotCalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotCalibrationView.swift; sourceTree = "<group>"; };
+		89EDED4D7D8116C58E45156D /* TrainingDiaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingDiaryView.swift; sourceTree = "<group>"; };
+		89F3C977D1EDC3FBE09FD7A8 /* TargetRingColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetRingColors.swift; sourceTree = "<group>"; };
+		93F977D707A5920E480F2EC7 /* TargetCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetCanvasView.swift; sourceTree = "<group>"; };
+		959DCDFAF7EAEDAEAA2F632B /* ArcheryLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcheryLocation.swift; sourceTree = "<group>"; };
+		977E1020322334DAAB8EC51E /* MarketingWatchDemoSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketingWatchDemoSeeder.swift; sourceTree = "<group>"; };
+		A1734811528732455CA862BC /* WatchVisualTargetCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchVisualTargetCanvasView.swift; sourceTree = "<group>"; };
+		A2CAC92F0CEE19FFC2CA899F /* WatchWorkoutState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchWorkoutState.swift; sourceTree = "<group>"; };
+		A8FEF26EBF7327204A85C197 /* ActiveWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutView.swift; sourceTree = "<group>"; };
+		A9286690D25D5FE3075A3611 /* MotionShotDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionShotDetector.swift; sourceTree = "<group>"; };
+		AA1817E73B49F3BF236760CD /* StabilityAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StabilityAnalyzer.swift; sourceTree = "<group>"; };
+		B033409BF3397BD866032CA2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B6E61AB71E7A4FF78DEE56A4 /* ArrowSet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrowSet.swift; sourceTree = "<group>"; };
+		B920F7A42E2F7E0B33C3C498 /* SightMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SightMark.swift; sourceTree = "<group>"; };
+		BA77A92DA927853DECDFD2D3 /* BowCalibrationEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BowCalibrationEditorView.swift; sourceTree = "<group>"; };
+		BB222E7F0497948BA59A6D67 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		BF29ECB199E81585635ACEF8 /* ArcheryShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcheryShortcuts.swift; sourceTree = "<group>"; };
+		C8383D43DDF2D9B8DA6F397D /* SightMarksCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SightMarksCalculatorView.swift; sourceTree = "<group>"; };
+		CBF20806EAE30D0E4A12BA72 /* TrainingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingSession.swift; sourceTree = "<group>"; };
+		D4154C2CDECB2A630A73ADCB /* MarketingDemoSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketingDemoSeeder.swift; sourceTree = "<group>"; };
+		DA3768802CBC6AD5BD382972 /* ActivityTargetLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityTargetLogoView.swift; sourceTree = "<group>"; };
+		DBAEEB0C20D09BF4037A044C /* WorkoutShareCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutShareCardView.swift; sourceTree = "<group>"; };
+		E3268340EA2A2834B8C335F9 /* WatchSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSettings.swift; sourceTree = "<group>"; };
+		E5114E39C6B6E4B65BDBEFA4 /* StabilityRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StabilityRingView.swift; sourceTree = "<group>"; };
+		E6C7EF6DD05948151B622D15 /* WorkoutArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutArchiveView.swift; sourceTree = "<group>"; };
+		EC369B87D84834C1729297E1 /* WorkoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutManager.swift; sourceTree = "<group>"; };
+		EDBC92FFCD1F6714C3DA1AA5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EE1AFAE742ADD104B5AFFED0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		EF1B42C92042C6D5740BFC11 /* EquipmentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentListView.swift; sourceTree = "<group>"; };
+		F5BF30870A7A0A18FA21FDD3 /* TargetMagnifierOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetMagnifierOverlay.swift; sourceTree = "<group>"; };
+		F766DA1A28EE82F5E06078B7 /* ArcheryWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcheryWatchApp.swift; sourceTree = "<group>"; };
+		FB14731E5B68146EF3CEACFD /* SessionMetricsSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionMetricsSummaryView.swift; sourceTree = "<group>"; };
+		FBB2836CEDE73F2C5FD05822 /* ArcheryPro.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ArcheryPro.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		892F8B68B9769F1779D6598C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				310881BFB83484F9877B4A01 /* ArcheryCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6C5C3581CE681646EBF5E08 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FBAB3679C2A4E83972A7D8B9 /* ArcheryCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		191B9C9523900A70A6F35DC8 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				852030EB648595F778C86204 /* ShotCalibrationView.swift */,
+				0E87042E5A6A484BF8C0383B /* WatchSettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		230E4799445932341C4CB43A /* ArcheryPro */ = {
+			isa = PBXGroup;
+			children = (
+				FBB2836CEDE73F2C5FD05822 /* ArcheryPro.entitlements */,
+				7D4034D3B5DC29C63084C9C3 /* ArcheryProApp.swift */,
+				EDBC92FFCD1F6714C3DA1AA5 /* Assets.xcassets */,
+				64D6AC88E93F813A5D4DF719 /* ContentView.swift */,
+				5FB5AAC4DEEAABB2FF848F32 /* Info.plist */,
+				BB222E7F0497948BA59A6D67 /* PrivacyInfo.xcprivacy */,
+				F72592B16016DD41BA9F5DC5 /* LaunchScreen.storyboard */,
+				8B07A84070557C24D4A6836F /* Models */,
+				5C07FDA28C9A8A72DBEC453B /* Services */,
+				6FB1A20379C045FAC4EB0396 /* Views */,
+			);
+			path = ArcheryPro;
+			sourceTree = "<group>";
+		};
+		295E7DBC43EA8312058E3FC9 /* Motion */ = {
+			isa = PBXGroup;
+			children = (
+				A9286690D25D5FE3075A3611 /* MotionShotDetector.swift */,
+				4D93734D246F02CDCF4147C3 /* ShotCalibrationRecorder.swift */,
+				AA1817E73B49F3BF236760CD /* StabilityAnalyzer.swift */,
+			);
+			path = Motion;
+			sourceTree = "<group>";
+		};
+		2B37410F35700B4AB9FD85B9 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				977E1020322334DAAB8EC51E /* MarketingWatchDemoSeeder.swift */,
+				53618B5083A60CAF7B6D1D92 /* Connectivity */,
+				EFC7ACD9FF5AAB51F0DFE7CF /* HealthKit */,
+				295E7DBC43EA8312058E3FC9 /* Motion */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		32293FD8A511D7E11A42F18A /* Vision */ = {
+			isa = PBXGroup;
+			children = (
+				705ED3248E645FFA6CD0A4F3 /* TargetPhotoCVDetector.swift */,
+			);
+			path = Vision;
+			sourceTree = "<group>";
+		};
+		367DF8272FDF2845A85D617E /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				DA3768802CBC6AD5BD382972 /* ActivityTargetLogoView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		3ED2B166410EFB2B1CCC22E8 /* Shortcuts */ = {
+			isa = PBXGroup;
+			children = (
+				BF29ECB199E81585635ACEF8 /* ArcheryShortcuts.swift */,
+			);
+			path = Shortcuts;
+			sourceTree = "<group>";
+		};
+		53618B5083A60CAF7B6D1D92 /* Connectivity */ = {
+			isa = PBXGroup;
+			children = (
+				0212EE63628218FDBEC15249 /* WatchSyncService.swift */,
+			);
+			path = Connectivity;
+			sourceTree = "<group>";
+		};
+		5C07FDA28C9A8A72DBEC453B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D4154C2CDECB2A630A73ADCB /* MarketingDemoSeeder.swift */,
+				9E74212855985E76E5842DD2 /* Export */,
+				E2409D4D664BD9AE33276056 /* Location */,
+				3ED2B166410EFB2B1CCC22E8 /* Shortcuts */,
+				32293FD8A511D7E11A42F18A /* Vision */,
+				F2097A2EE021A295F9D7BDCB /* WatchSync */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		6FB1A20379C045FAC4EB0396 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C2F2BA852E1D7F7374EC9840 /* Diary */,
+				996359B8E8AE7FA25B99864A /* Inventory */,
+				BAF0DE02B318C95902537D05 /* Locations */,
+				F12CE6579388EE7DA83A0D6E /* Sharing */,
+				E73AEB616A60F2C14EAC2EDF /* TargetCanvas */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		76D2B478C152581C538DAD86 /* ArcheryWatch */ = {
+			isa = PBXGroup;
+			children = (
+				2E56506BFA72F2AE55B9A04B /* ArcheryWatch.entitlements */,
+				F766DA1A28EE82F5E06078B7 /* ArcheryWatchApp.swift */,
+				843BB2127A5A7DEACC89DF60 /* Assets.xcassets */,
+				03CE8E4B4F86AE0FB4B2FBDE /* ContentView.swift */,
+				B033409BF3397BD866032CA2 /* Info.plist */,
+				7A0E151DEB3E91A4D5F36661 /* PrivacyInfo.xcprivacy */,
+				B857290D39AADAE977CA915D /* Models */,
+				2B37410F35700B4AB9FD85B9 /* Services */,
+				F81295DBF27C488E45AFD7FC /* Views */,
+			);
+			path = ArcheryWatch;
+			sourceTree = "<group>";
+		};
+		8087499B2886183989F3CAA5 /* Counter */ = {
+			isa = PBXGroup;
+			children = (
+				03335E401ED2064F0883864A /* ShotCounterView.swift */,
+			);
+			path = Counter;
+			sourceTree = "<group>";
+		};
+		8B07A84070557C24D4A6836F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				959DCDFAF7EAEDAEAA2F632B /* ArcheryLocation.swift */,
+				B6E61AB71E7A4FF78DEE56A4 /* ArrowSet.swift */,
+				1501628437CD85EFF03EDBEB /* BowEquipment.swift */,
+				B920F7A42E2F7E0B33C3C498 /* SightMark.swift */,
+				CBF20806EAE30D0E4A12BA72 /* TrainingSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8C6F5DEEE7D97385645DA06C /* Metrics */ = {
+			isa = PBXGroup;
+			children = (
+				FB14731E5B68146EF3CEACFD /* SessionMetricsSummaryView.swift */,
+				74AF8B62C619B16F318A0D7A /* ShotDetailView.swift */,
+			);
+			path = Metrics;
+			sourceTree = "<group>";
+		};
+		961E898087FB7B51EBB83423 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				77CA5C07B3F0CF07EBA2818D /* ArcheryPro.app */,
+				72849768A8AE3B844F4CE8C3 /* ArcheryWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		996359B8E8AE7FA25B99864A /* Inventory */ = {
+			isa = PBXGroup;
+			children = (
+				BA77A92DA927853DECDFD2D3 /* BowCalibrationEditorView.swift */,
+				EF1B42C92042C6D5740BFC11 /* EquipmentListView.swift */,
+				C8383D43DDF2D9B8DA6F397D /* SightMarksCalculatorView.swift */,
+			);
+			path = Inventory;
+			sourceTree = "<group>";
+		};
+		9E74212855985E76E5842DD2 /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				35242A3720244ABDEEF9E831 /* BackupExportService.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		B857290D39AADAE977CA915D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				440524D5802B132C3F0337C1 /* ShotCounterState.swift */,
+				E3268340EA2A2834B8C335F9 /* WatchSettings.swift */,
+				A2CAC92F0CEE19FFC2CA899F /* WatchWorkoutState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BAF0DE02B318C95902537D05 /* Locations */ = {
+			isa = PBXGroup;
+			children = (
+				21AC84104630174CE9650930 /* LocationsDashboardView.swift */,
+			);
+			path = Locations;
+			sourceTree = "<group>";
+		};
+		BDBA0D6D7CB14205571281D2 = {
+			isa = PBXGroup;
+			children = (
+				230E4799445932341C4CB43A /* ArcheryPro */,
+				76D2B478C152581C538DAD86 /* ArcheryWatch */,
+				FFF64A8BFFAF9F2D4A7E2FF8 /* Packages */,
+				961E898087FB7B51EBB83423 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C2F2BA852E1D7F7374EC9840 /* Diary */ = {
+			isa = PBXGroup;
+			children = (
+				59B98EF7487F92C217B19480 /* AnalyticsDashboardView.swift */,
+				1B8CF11553B034E5D86854EA /* CameraPickerView.swift */,
+				580A31ACDC6190EE7AF9F4BA /* MatchPlaySimulatorView.swift */,
+				3A31BDBF322839A86FA9E130 /* NewSessionSheet.swift */,
+				341CDF704D401D3FB25510D1 /* SessionScoringView.swift */,
+				89EDED4D7D8116C58E45156D /* TrainingDiaryView.swift */,
+				38B1F0480A9F09DC2415DB42 /* WALineTimerSheet.swift */,
+				E6C7EF6DD05948151B622D15 /* WorkoutArchiveView.swift */,
+			);
+			path = Diary;
+			sourceTree = "<group>";
+		};
+		D19E1D62328ACA4A534458CF /* Workout */ = {
+			isa = PBXGroup;
+			children = (
+				A8FEF26EBF7327204A85C197 /* ActiveWorkoutView.swift */,
+				4C3A386FBFF4645A2D974326 /* ShotPhaseBannerView.swift */,
+				E5114E39C6B6E4B65BDBEFA4 /* StabilityRingView.swift */,
+				1B69B39BCE03ECC46E759C78 /* WatchTimerAndBreathingView.swift */,
+			);
+			path = Workout;
+			sourceTree = "<group>";
+		};
+		D4740D1791F37EB66E0E2846 /* Scoring */ = {
+			isa = PBXGroup;
+			children = (
+				0664C5F209C1FDA14CCE82D4 /* QuickScoreInputView.swift */,
+				20748078BEC0BA19F098AF62 /* TargetRingColors.swift */,
+				A1734811528732455CA862BC /* WatchVisualTargetCanvasView.swift */,
+			);
+			path = Scoring;
+			sourceTree = "<group>";
+		};
+		E2409D4D664BD9AE33276056 /* Location */ = {
+			isa = PBXGroup;
+			children = (
+				1E0D795B13BB75C87AB12CF5 /* LocationManager.swift */,
+			);
+			path = Location;
+			sourceTree = "<group>";
+		};
+		E73AEB616A60F2C14EAC2EDF /* TargetCanvas */ = {
+			isa = PBXGroup;
+			children = (
+				0EB196003ACEE6274C8276EF /* ScoreButtonsBar.swift */,
+				93F977D707A5920E480F2EC7 /* TargetCanvasView.swift */,
+				F5BF30870A7A0A18FA21FDD3 /* TargetMagnifierOverlay.swift */,
+				89F3C977D1EDC3FBE09FD7A8 /* TargetRingColors.swift */,
+			);
+			path = TargetCanvas;
+			sourceTree = "<group>";
+		};
+		EFC7ACD9FF5AAB51F0DFE7CF /* HealthKit */ = {
+			isa = PBXGroup;
+			children = (
+				EC369B87D84834C1729297E1 /* WorkoutManager.swift */,
+			);
+			path = HealthKit;
+			sourceTree = "<group>";
+		};
+		F12CE6579388EE7DA83A0D6E /* Sharing */ = {
+			isa = PBXGroup;
+			children = (
+				DBAEEB0C20D09BF4037A044C /* WorkoutShareCardView.swift */,
+				44CA48C9A2437BD56DE66BB2 /* WorkoutShareSheet.swift */,
+			);
+			path = Sharing;
+			sourceTree = "<group>";
+		};
+		F2097A2EE021A295F9D7BDCB /* WatchSync */ = {
+			isa = PBXGroup;
+			children = (
+				1183B6623DE4ED320A2F39DE /* PhoneSyncService.swift */,
+			);
+			path = WatchSync;
+			sourceTree = "<group>";
+		};
+		F81295DBF27C488E45AFD7FC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				367DF8272FDF2845A85D617E /* Components */,
+				8087499B2886183989F3CAA5 /* Counter */,
+				8C6F5DEEE7D97385645DA06C /* Metrics */,
+				D4740D1791F37EB66E0E2846 /* Scoring */,
+				191B9C9523900A70A6F35DC8 /* Settings */,
+				D19E1D62328ACA4A534458CF /* Workout */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FFF64A8BFFAF9F2D4A7E2FF8 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				48F4BB2FE0BFF24E7273690D /* ArcheryCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		644E8481CC2B6DD3BADF1130 /* ArcheryWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 35D9574AD52AF900032F25B5 /* Build configuration list for PBXNativeTarget "ArcheryWatch" */;
+			buildPhases = (
+				FEDD4B859506A0A265723C53 /* Sources */,
+				A448CE6CC510CCE72786FB3E /* Resources */,
+				B6C5C3581CE681646EBF5E08 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ArcheryWatch;
+			packageProductDependencies = (
+				78C699C136551A7B89A3CB0C /* ArcheryCore */,
+			);
+			productName = ArcheryWatch;
+			productReference = 72849768A8AE3B844F4CE8C3 /* ArcheryWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6B3402E077CD6A66C2663A3D /* ArcheryPro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 299E3FE466666AB85173D92C /* Build configuration list for PBXNativeTarget "ArcheryPro" */;
+			buildPhases = (
+				E93D810FEA39FC7FC7369D1A /* Sources */,
+				485413D0876877E97C01C6A3 /* Resources */,
+				892F8B68B9769F1779D6598C /* Frameworks */,
+				B84B53C328503A71EEFED2C9 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				17B67B81FAAC337658FDF5ED /* PBXTargetDependency */,
+			);
+			name = ArcheryPro;
+			packageProductDependencies = (
+				8E00F8B42C639777698490EB /* ArcheryCore */,
+			);
+			productName = ArcheryPro;
+			productReference = 77CA5C07B3F0CF07EBA2818D /* ArcheryPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		827A27E2E26F01FFF892DC9A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					644E8481CC2B6DD3BADF1130 = {
+						DevelopmentTeam = 886CSW93R8;
+						ProvisioningStyle = Automatic;
+					};
+					6B3402E077CD6A66C2663A3D = {
+						DevelopmentTeam = 886CSW93R8;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D5D07120043AFCF6078D2998 /* Build configuration list for PBXProject "Archery" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BDBA0D6D7CB14205571281D2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				44C94AE751F350F0586A5D3E /* XCLocalSwiftPackageReference "ArcheryCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 961E898087FB7B51EBB83423 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6B3402E077CD6A66C2663A3D /* ArcheryPro */,
+				644E8481CC2B6DD3BADF1130 /* ArcheryWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		485413D0876877E97C01C6A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1824095F3C4DFA3E640C64C0 /* Assets.xcassets in Resources */,
+				CA0F457B34E6D44E23479C69 /* LaunchScreen.storyboard in Resources */,
+				207889AD16FC79E363AEEFDB /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A448CE6CC510CCE72786FB3E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC485A094836F5341C142331 /* Assets.xcassets in Resources */,
+				3F1F7ADE6243E69D87776066 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E93D810FEA39FC7FC7369D1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C4F2C6EC6793D7D616A2316 /* AnalyticsDashboardView.swift in Sources */,
+				21D8BF1CFD458BB2C826A3C6 /* ArcheryLocation.swift in Sources */,
+				9BC9C94D83BD00882E9BD138 /* ArcheryProApp.swift in Sources */,
+				EF01410DE5245D789EEF9C7B /* ArcheryShortcuts.swift in Sources */,
+				E819CBCEAA5C8410F2DCF5B0 /* ArrowSet.swift in Sources */,
+				0BEF90C79D85EF311E93564E /* BackupExportService.swift in Sources */,
+				A3EC0B1E8DF920545E0FF9B8 /* BowCalibrationEditorView.swift in Sources */,
+				35711C3EED870BDED0C1CD48 /* BowEquipment.swift in Sources */,
+				3218CBE12A079A2B4CC1D762 /* CameraPickerView.swift in Sources */,
+				75B8DDF1542ECC8E373B3480 /* ContentView.swift in Sources */,
+				95F22FE39C4B746B60BA6516 /* EquipmentListView.swift in Sources */,
+				A84112106DF1FFF9965B640A /* LocationManager.swift in Sources */,
+				F0101586B9DB63BB3E1C9812 /* LocationsDashboardView.swift in Sources */,
+				19A8BD7ED49201983760BDA3 /* MarketingDemoSeeder.swift in Sources */,
+				35B5A403045F5FE49114262B /* MatchPlaySimulatorView.swift in Sources */,
+				D1DA41269618E9B2923DC3A4 /* NewSessionSheet.swift in Sources */,
+				2ECAA8474FEE1CB252FACAE7 /* PhoneSyncService.swift in Sources */,
+				FFB2321DDB8F3A23B7A0B120 /* ScoreButtonsBar.swift in Sources */,
+				009DFAFD95CDBBA98BCC24DF /* SessionScoringView.swift in Sources */,
+				3BB5079E540A8105DDBFF704 /* SightMark.swift in Sources */,
+				F02947645278079193B1D4D4 /* SightMarksCalculatorView.swift in Sources */,
+				61987FBDF1DD40FBADB57CD0 /* TargetCanvasView.swift in Sources */,
+				E253BF4F09989BA50009FD59 /* TargetMagnifierOverlay.swift in Sources */,
+				2A724CC7343847B59E5AFBCF /* TargetPhotoCVDetector.swift in Sources */,
+				DD9F3C7C9A0C1595F2AE563D /* TargetRingColors.swift in Sources */,
+				A4C04EB96805C301D23C97B1 /* TrainingDiaryView.swift in Sources */,
+				3D2F4AE352E0D5AD78A3944D /* TrainingSession.swift in Sources */,
+				6D1EE27C06D4A8777020C5A1 /* WALineTimerSheet.swift in Sources */,
+				C49BA08E7E6B450F17FEFB19 /* WorkoutArchiveView.swift in Sources */,
+				C915A44AD2EE58F201F2EE92 /* WorkoutShareCardView.swift in Sources */,
+				5CB7201083DB061211C9E1E9 /* WorkoutShareSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEDD4B859506A0A265723C53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E40B2CA9139780D7BE7207F5 /* ActiveWorkoutView.swift in Sources */,
+				8C392EBBBF81F39AA2F96587 /* ActivityTargetLogoView.swift in Sources */,
+				73A0FA8AF5F4D834123A347C /* ArcheryWatchApp.swift in Sources */,
+				DF0D0711AAF630ACCAC24651 /* ContentView.swift in Sources */,
+				2A0AFE9F5BBAF82FB4CA2071 /* MarketingWatchDemoSeeder.swift in Sources */,
+				2C1A0C2586E24900BFE78CE7 /* MotionShotDetector.swift in Sources */,
+				67EEAF324025D51CBAC2BB24 /* QuickScoreInputView.swift in Sources */,
+				445DEDE46A52ED7E992B2003 /* SessionMetricsSummaryView.swift in Sources */,
+				8C3AEFC5143551C6FEE98F5B /* ShotCalibrationRecorder.swift in Sources */,
+				0B5004C07598D54882118965 /* ShotCalibrationView.swift in Sources */,
+				918205A503CD1A5953320EA4 /* ShotCounterState.swift in Sources */,
+				3EC06B8B69930A57E32A2FCC /* ShotCounterView.swift in Sources */,
+				FBC000928FDEE4A8E2A3D786 /* ShotDetailView.swift in Sources */,
+				D9F1FE4A3BC024D5EEF909CF /* ShotPhaseBannerView.swift in Sources */,
+				3FCD8E78C355552384548269 /* StabilityAnalyzer.swift in Sources */,
+				ED7F33C36000412316DC0FBC /* StabilityRingView.swift in Sources */,
+				C4CD466ADB1F1BDA7AD0E9D5 /* TargetRingColors.swift in Sources */,
+				A054D7BA0B5FD3F284AA4AD0 /* WatchSettings.swift in Sources */,
+				F073467B967C493A9CB9C009 /* WatchSettingsView.swift in Sources */,
+				BD88FD7541235A6EC443F16C /* WatchSyncService.swift in Sources */,
+				60FAFB326C970281351F58CF /* WatchTimerAndBreathingView.swift in Sources */,
+				43F79F7CD1C99AC255048DBF /* WatchVisualTargetCanvasView.swift in Sources */,
+				FBC6F6AE71A98A7017A31B4C /* WatchWorkoutState.swift in Sources */,
+				66AB7050E4FC1DBEE92EC6A6 /* WorkoutManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		17B67B81FAAC337658FDF5ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 644E8481CC2B6DD3BADF1130 /* ArcheryWatch */;
+			targetProxy = F1733AD466773B6747602291 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F72592B16016DD41BA9F5DC5 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EE1AFAE742ADD104B5AFFED0 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1811F4637291E156CA766380 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ArcheryPro/ArcheryPro.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = 886CSW93R8;
+				INFOPLIST_FILE = ArcheryPro/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.ksholokhov.ArcheryPro;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2661B52B1D7FE2A101EF08E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		42039207F6EBD3D9B3803758 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ArcheryPro/ArcheryPro.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = 886CSW93R8;
+				INFOPLIST_FILE = ArcheryPro/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.ksholokhov.ArcheryPro;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8375C2F792609DE69546DD48 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ArcheryWatch/ArcheryWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = 886CSW93R8;
+				INFOPLIST_FILE = ArcheryWatch/Info.plist;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.ksholokhov.ArcheryPro.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D5AE0FE62A595622372268E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ArcheryWatch/ArcheryWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = 886CSW93R8;
+				INFOPLIST_FILE = ArcheryWatch/Info.plist;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.ksholokhov.ArcheryPro.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		FD4888A0699F595DBA41B318 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		299E3FE466666AB85173D92C /* Build configuration list for PBXNativeTarget "ArcheryPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1811F4637291E156CA766380 /* Debug */,
+				42039207F6EBD3D9B3803758 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		35D9574AD52AF900032F25B5 /* Build configuration list for PBXNativeTarget "ArcheryWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5AE0FE62A595622372268E9 /* Debug */,
+				8375C2F792609DE69546DD48 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D5D07120043AFCF6078D2998 /* Build configuration list for PBXProject "Archery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2661B52B1D7FE2A101EF08E5 /* Debug */,
+				FD4888A0699F595DBA41B318 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		44C94AE751F350F0586A5D3E /* XCLocalSwiftPackageReference "ArcheryCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ArcheryCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		78C699C136551A7B89A3CB0C /* ArcheryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ArcheryCore;
+		};
+		8E00F8B42C639777698490EB /* ArcheryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ArcheryCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 827A27E2E26F01FFF892DC9A /* Project object */;
+}
