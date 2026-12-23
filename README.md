@@ -16,7 +16,7 @@
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20On--Device%20Offline-2563eb)](#privacy--offline-storage)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b.svg)](LICENSE)
 
-[**🌐 Website**](https://1orgar.github.io/archerypro/) · [**📋 Release Notes (`v1.1.0`)**](RELEASE_NOTES.md) · [**🗺 Roadmap**](ROADMAP.md) · [**📦 App Store Materials (`publish/`)**](publish/APP_STORE_METADATA.md)
+[**🌐 Website**](https://1orgar.github.io/archerypro/) · [**📋 Release Notes (`v1.1.0`)**](RELEASE_NOTES.md) · [**📦 App Store Materials (`publish/`)**](publish/APP_STORE_METADATA.md)
 
 </div>
 

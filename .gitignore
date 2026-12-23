@@ -23,9 +23,10 @@ xcuserdata/
 .agents/
 scratch/
 
-# Separate GitHub Pages repository (1orgar/archerypro) & legacy draft materials
+# Separate GitHub Pages repository (1orgar/archerypro), local roadmap & legacy draft materials
 WebLanding/
 AppStoreMaterials/
+ROADMAP.md
 
 # Archives & Distribution
 *.xcarchive
