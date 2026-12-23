@@ -9,6 +9,7 @@
 **Precision World Archery training diary, parabolic sight ballistics, and 200Hz on-wrist SCATT-lite biomechanics.**  
 <sub>Native Swift 6 / SwiftUI · SwiftData · CoreMotion 200Hz · HealthKit · 100% Offline-First</sub>
 
+[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/app/archerypro/id6807936236)
 [![Platform](https://img.shields.io/badge/Platform-iOS%2017%2B%20%7C%20iPadOS%2017%2B%20%7C%20watchOS%2010%2B-000000?logo=apple)](https://developer.apple.com/ios/)
 [![Swift](https://img.shields.io/badge/Swift-6.0%20Concurrency-F05138?logo=swift&logoColor=white)](https://swift.org)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Zero%20External%20SDKs-10b981)](#-architecture)
